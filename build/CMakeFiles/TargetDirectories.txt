@@ -1,0 +1,4 @@
+/mnt/c/Users/rakes/key-value/build/CMakeFiles/redis-lite.dir
+/mnt/c/Users/rakes/key-value/build/CMakeFiles/redis-benchmark.dir
+/mnt/c/Users/rakes/key-value/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/rakes/key-value/build/CMakeFiles/rebuild_cache.dir

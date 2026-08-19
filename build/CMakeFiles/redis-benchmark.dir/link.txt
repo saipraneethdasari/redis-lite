@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/redis-benchmark.dir/link.d "CMakeFiles/redis-benchmark.dir/benchmark/benchmark.cpp.o" -o redis-benchmark  -lpthread
